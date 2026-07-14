@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm Oliwia 👋</h1>
 
 <p align="center">
-  <b>M.Sc. in Computer Science · Warsaw, Poland</b>
+  <b>Computer Science Graduate · Warsaw, Poland</b>
 </p>
 
 <!--
