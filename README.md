@@ -23,13 +23,7 @@ I'm a **Computer Science graduate** interested in **cybersecurity, fraud detecti
 * 🛡️ Cybersecurity research
 
 ## 🚧 Currently learning
-
-* 🧪 **Hack The Box**
-* 🔐 **CompTIA Security+**
-* 🐍 **Python PCAP**
 * 🌐 Cybersecurity fundamentals
-* 🛡️ Ethical hacking & penetration testing
-* 🔎 Threat intelligence
 
 
 ## 🛠️ Currently building
