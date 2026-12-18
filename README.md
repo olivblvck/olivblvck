@@ -23,12 +23,13 @@ I'm a **Computer Science graduate** interested in **cybersecurity, fraud detecti
 * 🛡️ Cybersecurity research
 
 ## 🚧 Currently learning
-* 🌐 Cybersecurity fundamentals
+* 🌐 Cybersecurity & Networking
 
 
 ## 🛠️ Currently building
 
-**Safari Phishing Detector** - a Safari browser extension that automatically warns users about malicious and phishing websites in real time.
+**Safari Phishing Detector** - a Safari browser extension that automatically warns users about malicious and phishing websites in real time. (private repository, in progress)
+**Blisterek** - An iPhone app that ensures you never forget your medications and supplements. Track cycles, record measurements and notes, and generate PDF reports for your doctor (private repository, in progress)
 
 
 ## 🤖 AI tools
